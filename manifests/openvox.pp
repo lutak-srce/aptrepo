@@ -7,7 +7,7 @@
 #   include aptrepo::openvox
 #
 class aptrepo::openvox (
-  $repo = 'openvox8'
+  $repo = 'openvox9'
 ){
   include apt
 
