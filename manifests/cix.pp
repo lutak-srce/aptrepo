@@ -14,7 +14,7 @@ class aptrepo::cix (
   include apt
 
   apt::source { 'cix':
-    location => 'http://cixpkg.srce.hr/repos/apt/debian',
+    location => "http://cixpkg.srce.hr/${repo}/apt/debian",
     release  => $facts['os']['distro']['codename'],
     repos    => 'main',
     include  => { src => false },
