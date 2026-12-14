@@ -5,9 +5,12 @@
 #
 # Sample Usage:
 #   include aptrepo::cix
+#   @param repo 
+#     Use for different path
 #
-class aptrepo::cix {
-
+class aptrepo::cix (
+  String $repo = 'repos'
+) {
   include apt
 
   apt::source { 'cix':
@@ -20,5 +23,4 @@ class aptrepo::cix {
       'source' => 'http://cixpkg.srce.hr/repos/bookworm.gpg.key',
     },
   }
-
 }
